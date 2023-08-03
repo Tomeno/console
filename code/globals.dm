@@ -13,6 +13,8 @@ world
 	hub = "Exadv1.console"
 	name = "console"
 	status = "Version N2.3"
+	icon_size = 32
+	fps = SERVER_FPS
 	New()
 		..()
 		status = "Version [n_version][n_sub]"
@@ -44,5 +46,7 @@ obj
 
 
 obj
-	var
-	obj/items/lock/lock
+	var/obj/items/lock/lock
+
+client
+	fps = CLIENT_FPS

@@ -73,3 +73,17 @@
 
 /// Call by name proc reference, checks if the proc is an existing global proc
 #define GLOBAL_PROC_REF(X) (/proc/##X)
+
+
+// Taken from Ter13's smooth movement tutorial (https://www.byond.com/forum/post/1573076)
+#define MOVE_SLIDE 1
+#define MOVE_JUMP 2
+#define MOVE_TELEPORT 4
+
+#define TILE_WIDTH  32
+#define TILE_HEIGHT 32
+
+// magic number zone
+#define SERVER_FPS  25
+#define CLIENT_FPS  40
+#define TICK_LAG    (10 / SERVER_FPS)

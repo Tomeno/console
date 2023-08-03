@@ -17,6 +17,7 @@
 #include "code\admin\admin.dm"
 #include "code\admin\spawn_obj.dm"
 #include "code\atom\defaults.dm"
+#include "code\atom\movement.dm"
 #include "code\changelog\changes.dm"
 #include "code\client\client.dm"
 #include "code\client\zooming.dm"
