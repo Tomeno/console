@@ -5,7 +5,7 @@
 
 client
 	var/mouses_down = 0	  //variable for what keys are being held down
-	command_text = "say "
+	//command_text = "say "
 	New()
 		winset(src,null,"reset=true")
 		winset(src,"default","is-maximized=true")
