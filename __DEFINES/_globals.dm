@@ -84,6 +84,6 @@
 #define TILE_HEIGHT 32
 
 // magic number zone
-#define SERVER_FPS  25
-#define CLIENT_FPS  40
+#define SERVER_FPS  60
+#define CLIENT_FPS  60
 #define TICK_LAG    (10 / SERVER_FPS)
