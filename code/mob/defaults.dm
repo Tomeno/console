@@ -47,6 +47,7 @@ mob
 		src.rname = src.key
 
 		src << motd
+		//window_command("computer_dock")
 		..()
 
 	Stat()

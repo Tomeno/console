@@ -13,7 +13,7 @@ mob
 					else cy = "laptop"
 					src << output(null,"[cy]_window.computer_output")
 					winset(src,"computer_window.computer_input","focus=\"true\"")
-				if("computer_dock")
+				/*if("computer_dock")
 					var/is_docked = winget(src,"info_window.info_child","right")
 					switch(is_docked)
 						if("computer_docked")
@@ -29,7 +29,7 @@ mob
 							winset(src,"computer_window.dock_button","text=\"Undock\"")
 							winshow(src,"computer_main",0)
 							computer_docked = 1
-					winset(src,"computer_window.computer_input","focus=\"true\"")
+					winset(src,"computer_window.computer_input","focus=\"true\"")*/
 				if("shutdown")
 					var/cy = winget(src,"computer_window.operating_tab","current-tab")
 					if(cy == "desktop_window") cy = "desktop"

@@ -162,49 +162,31 @@ menu "menu"
 		saved-params = "is-checked"
 
 
-window "computer_docked"
-	elem "computer_docked"
-		type = MAIN
-		pos = 281,0
-		size = 640x480
-		anchor1 = -1,-1
-		anchor2 = -1,-1
-		saved-params = "pos;size;is-maximized"
-		titlebar = false
-		statusbar = false
-		can-close = false
-		can-minimize = false
-		can-resize = false
-		is-pane = true
-	elem "docked_child"
-		type = CHILD
-		pos = 0,0
-		size = 640x480
-		anchor1 = 0,0
-		anchor2 = 100,100
-		saved-params = "splitter"
-		left = "computer_window"
-		right = "output_window"
-		is-vert = false
-
 window "computer_main"
 	elem "computer_main"
 		type = MAIN
-		pos = 281,0
+		pos = 229,0
 		size = 640x480
 		anchor1 = -1,-1
 		anchor2 = -1,-1
+		background-color = none
 		is-visible = false
 		saved-params = "pos;size;is-maximized"
 		title = "Console Screen"
 		statusbar = false
 		menu = "computer_menu"
+		outer-size = 656x539
+		outer-pos = 291,0
+		inner-pos = 8,51
+		screen-size = 2498x1440
+		screen-pos = 62,0
 	elem "computer_child"
 		type = CHILD
 		pos = 0,0
 		size = 640x480
 		anchor1 = 0,0
 		anchor2 = 100,100
+		background-color = none
 		saved-params = "splitter"
 		left = "computer_window"
 		is-vert = false
@@ -212,18 +194,24 @@ window "computer_main"
 window "computer_window"
 	elem "computer_window"
 		type = MAIN
-		pos = 281,0
-		size = 640x480
+		pos = 229,0
+		size = 517x480
 		anchor1 = -1,-1
 		anchor2 = -1,-1
 		background-color = #000000
-		is-visible = false
 		saved-params = "pos;size;is-maximized"
 		title = "Console Window"
 		statusbar = false
+		is-pane = true
+		outer-size = 533x519
+		outer-pos = 291,0
+		inner-size = 517x480
+		inner-pos = 8,31
+		screen-size = 2498x1440
+		screen-pos = 62,0
 	elem "add_button"
 		type = BUTTON
-		pos = 448,456
+		pos = 325,456
 		size = 72x21
 		anchor1 = 100,100
 		anchor2 = -1,-1
@@ -236,7 +224,7 @@ window "computer_window"
 	elem "operating_tab"
 		type = TAB
 		pos = 0,0
-		size = 640x454
+		size = 517x454
 		anchor1 = 0,0
 		anchor2 = 100,100
 		text-color = #ffffff
@@ -248,7 +236,7 @@ window "computer_window"
 	elem "computer_input"
 		type = INPUT
 		pos = 2,456
-		size = 446x21
+		size = 323x21
 		anchor1 = 0,100
 		anchor2 = 100,100
 		text-color = #ffffff
@@ -258,7 +246,7 @@ window "computer_window"
 		command = "!> "
 	elem "clear_button"
 		type = BUTTON
-		pos = 518,456
+		pos = 395,456
 		size = 60x21
 		anchor1 = 100,100
 		anchor2 = -1,-1
@@ -270,12 +258,13 @@ window "computer_window"
 		command = "window-command \"computer_clear\""
 	elem "dock_button"
 		type = BUTTON
-		pos = 578,456
+		pos = 455,456
 		size = 60x21
 		anchor1 = 100,100
 		anchor2 = -1,-1
 		text-color = #ffffff
 		background-color = #004800
+		is-disabled = true
 		border = sunken
 		saved-params = "is-checked"
 		text = "Dock"
@@ -404,7 +393,6 @@ window "laptop_window"
 		anchor1 = -1,-1
 		anchor2 = -1,-1
 		background-color = #000000
-		is-visible = false
 		saved-params = "pos;size;is-maximized"
 		title = "Laptop"
 		titlebar = false
