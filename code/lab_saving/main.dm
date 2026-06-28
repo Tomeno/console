@@ -78,10 +78,10 @@ area
 				var/savefile/F = new("saves/labs/new/[ckey(src.name)].lab")
 				F["lab"] << src
 
-			Load(mob/caller)
+			Load(mob/callerr)
 				var/save_name = "saves/labs/new/[ckey(src.name)].lab"
 				if(!fexists(save_name))
-					caller << "no save file...skipped"
+					callerr << "no save file...skipped"
 					sleep(5)
 					return
 				var/mob/myowner
@@ -101,14 +101,14 @@ area
 				var/area/save_location/loaded
 				F["lab"] >> loaded
 				if(!loaded)
-					caller << "failed"
+					callerr << "failed"
 					return
 				if(myowner) myowner.my_labs += loaded
 				for(var/mob/M in mobs_in_me)
 					M.loc = locate(M.save_x,M.save_y,M.save_z)
 				for(var/mob/M in loaded)
 					if(!M.client) del(M)
-				caller << "[loaded.name] successfully loaded."
+				callerr << "[loaded.name] successfully loaded."
 				del(src)
 				sleep(10)
 
